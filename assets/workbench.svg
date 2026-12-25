@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="500" viewBox="0 0 880 500">
+<rect width="880" height="500" rx="20" fill="#f2efe9"/>
+<rect width="880" height="64" fill="#1c1f1e"/><text x="32" y="40" font-family="Verdana" font-size="21" font-weight="700" fill="#f2efe9">EmbedPhama workbench</text><text x="690" y="40" font-family="Verdana" font-size="13" fill="#e3a82b">synthetic demo data</text>
+<g font-family="Verdana">
+<rect x="32" y="92" width="150" height="376" rx="14" fill="#e7e0d2"/>
+<text x="52" y="132" font-size="15" font-weight="700" fill="#1c1f1e">Workspaces</text>
+<g font-size="14" fill="#333"><text x="52" y="176">Free sale</text><text x="52" y="216">Prescription</text><text x="52" y="256">Cashier</text><text x="52" y="296">Warehouse</text><text x="52" y="336">Owner</text><text x="52" y="376">Support</text></g>
+<rect x="206" y="92" width="642" height="112" rx="14" fill="#ffffff"/><text x="232" y="132" font-size="17" font-weight="700" fill="#1c1f1e">Live work queue</text><text x="232" y="164" font-size="14" fill="#555">Suspended documents stay resumable. Nothing is deleted; cancel carries a reason.</text>
+<rect x="206" y="228" width="306" height="112" rx="14" fill="#ffffff"/><text x="232" y="268" font-size="16" font-weight="700" fill="#1c1f1e">Exact drug search</text><text x="232" y="298" font-size="14" fill="#555">Lookalike names are flagged before selection.</text>
+<rect x="542" y="228" width="306" height="112" rx="14" fill="#ffffff"/><text x="568" y="268" font-size="16" font-weight="700" fill="#1c1f1e">Every number named</text><text x="568" y="298" font-size="14" fill="#555">Unit, source and date travel with each price.</text>
+<rect x="206" y="364" width="642" height="104" rx="14" fill="#1c1f1e"/><text x="232" y="404" font-size="16" font-weight="700" fill="#e3a82b">Internal command bar</text><text x="232" y="434" font-size="14" fill="#f2efe9">A Persian command maps to a predefined task. Ambiguity returns options, never a guess.</text>
+</g></svg>
