@@ -1,14 +1,12 @@
-<div align="center">
-
 # EmbedPhama
 
 **Integrated pharmacy software — a painless backpack for the pharmacy.**
 
 [English](README.md) · [فارسی](README.fa.md)
 
-![Verified build evidence](assets/evidence.svg)
+![Status](https://img.shields.io/badge/status-in%20build-0969da?style=flat-square) ![Core](https://img.shields.io/badge/core-private-57606a?style=flat-square) ![Evidence](https://img.shields.io/badge/evidence-dated%202026--12--25-1a7f37?style=flat-square)
 
-</div>
+
 
 > This is a public showcase. The product core is private; no operational
 > code, keys or pharmacy data are published here. Status figures below are
@@ -32,7 +30,6 @@ does free sale, prescription work and cashier. The first user is our own
 pharmacy; our own problems are solved first, in the open queue, before any
 other pharmacy is asked to trust it.
 
-![Workbench concept with synthetic data](assets/workbench.svg)
 
 ## Six workspaces, one core
 
